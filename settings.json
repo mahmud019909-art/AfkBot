@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "FX_Official",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
-    "version": "1.20.1",
+    "ip": "pley.plux.gg",
+    "port": 26955,
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "DarkZyroxback"
+      "password": "mahmud@2011"
     },
     "anti-afk": {
       "enabled": true,
